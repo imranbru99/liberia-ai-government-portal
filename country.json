@@ -1,0 +1,565 @@
+{
+  "name": "Liberia",
+  "slug": "liberia",
+  "iso2": "LR",
+  "accent": "#002868",
+  "capital": "Monrovia",
+  "officialName": "Republic of Liberia",
+  "tagline": "Monrovia desks for the Ministry of Health and the National Identification Registry",
+  "population": "≈5.5 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "County health team steps written for the Ministry of Health",
+    "Liberia Revenue Authority filings pointed at Finance and Development Planning",
+    "County and district routing for Monrovia, Ganta, and Buchanan"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "internal-affairs",
+    "gender-children-social",
+    "agriculture"
+  ],
+  "nationalFocus": "Sending hospital, school, and revenue files to the Monrovia ministry or the county office that holds them.",
+  "geo": {
+    "levels": [
+      "County",
+      "District",
+      "Clan"
+    ],
+    "regions": [
+      {
+        "name": "Montserrado",
+        "districts": [
+          {
+            "name": "Greater Monrovia",
+            "areas": [
+              "Sinkor",
+              "Paynesville",
+              "New Kru Town"
+            ]
+          },
+          {
+            "name": "Careysburg",
+            "areas": [
+              "Careysburg",
+              "Bensonville",
+              "Crozierville"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nimba",
+        "districts": [
+          {
+            "name": "Sanniquellie-Mah",
+            "areas": [
+              "Sanniquellie",
+              "Ganta",
+              "Karnplay"
+            ]
+          },
+          {
+            "name": "Tappita",
+            "areas": [
+              "Tappita",
+              "Bahn",
+              "Zuolay"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bong",
+        "districts": [
+          {
+            "name": "Jorquelleh",
+            "areas": [
+              "Gbarnga",
+              "Cuttington",
+              "Totota"
+            ]
+          },
+          {
+            "name": "Suakoko",
+            "areas": [
+              "Suakoko",
+              "Phebe",
+              "Salala"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lofa",
+        "districts": [
+          {
+            "name": "Voinjama",
+            "areas": [
+              "Voinjama",
+              "Zorzor",
+              "Kolahun"
+            ]
+          },
+          {
+            "name": "Foya",
+            "areas": [
+              "Foya",
+              "Kolba",
+              "Mendikorma"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grand Bassa",
+        "districts": [
+          {
+            "name": "Buchanan",
+            "areas": [
+              "Buchanan",
+              "Owensgrove",
+              "Harlandsville"
+            ]
+          },
+          {
+            "name": "District 3",
+            "areas": [
+              "Edina",
+              "Upper Buchanan",
+              "Trade Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Margibi",
+        "districts": [
+          {
+            "name": "Kakata",
+            "areas": [
+              "Kakata",
+              "Unification Town",
+              "Borlala"
+            ]
+          },
+          {
+            "name": "Gibi",
+            "areas": [
+              "Gibi",
+              "Weala",
+              "Scheiffelin"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The elected president is head of state and head of government and appoints ministers confirmed by the Senate.",
+  "executive": "President Joseph Boakai is head of state and head of government. Ministers are appointed by the president and confirmed by the Senate. Verified 2 December 2026.",
+  "repoDescription": "Liberia citizen desk for President Joseph Boakai's cabinet, the Ministry of Health, and the Liberia Revenue Authority in Monrovia.",
+  "sources": [
+    "https://www.emansion.gov.lr/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Liberia"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs public hospitals in Monrovia and the county health teams.",
+      "services": [
+        {
+          "name": "County health team file",
+          "description": "A patient opens a file at a county health facility Residents of Liberia file this with Ministry of Health."
+        },
+        {
+          "name": "Referral to John F. Kennedy Medical Center",
+          "description": "A county hospital refers a patient to JFK Medical Center when needed Residents of Liberia file this with Ministry of Health."
+        },
+        {
+          "name": "Child health card",
+          "description": "A clinic updates the child health card Residents of Liberia file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Liberia, which counter accepts County health team file when the applicant lives outside the main city",
+        "A Referral to John F. Kennedy Medical Center file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Child health card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the County health team file packet, matching the civil identity record.",
+        "Scan Referral to John F. Kennedy Medical Center supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "County health team file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a county health facility Residents of Liberia file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the County health team file form must match the identity document Liberia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge County health team file at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs public schools and works with the examinations body on WAEC results.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Liberia file this with Ministry of Education."
+        },
+        {
+          "name": "WAEC result",
+          "description": "A candidate requests a WAEC result confirmation Residents of Liberia file this with Ministry of Education."
+        },
+        {
+          "name": "School transfer letter",
+          "description": "A pupil moving counties asks for a transfer letter Residents of Liberia file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Liberia, which counter accepts Public school place when the applicant lives outside the main city",
+        "A WAEC result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer letter after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan WAEC result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Liberia file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Liberia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Development Planning",
+      "icon": "Banknote",
+      "description": "Finance and Development Planning oversees the Liberia Revenue Authority Residents of Liberia use Ministry of Finance and Development Planning for this work.",
+      "services": [
+        {
+          "name": "LRA taxpayer account",
+          "description": "A person or business opens a taxpayer account at the Liberia Revenue Authority Residents of Liberia file this with Ministry of Finance and Development Planning."
+        },
+        {
+          "name": "GST filing",
+          "description": "A business files the goods and services tax return Residents of Liberia file this with Ministry of Finance and Development Planning."
+        },
+        {
+          "name": "Tax clearance certificate",
+          "description": "A contractor requests a tax clearance certificate Residents of Liberia file this with Ministry of Finance and Development Planning."
+        }
+      ],
+      "commonIssues": [
+        "In Liberia, which counter accepts LRA taxpayer account when the applicant lives outside the main city",
+        "A GST filing file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax clearance certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the LRA taxpayer account packet, matching the civil identity record.",
+        "Scan GST filing supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "LRA taxpayer account",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business opens a taxpayer account at the Liberia Revenue Authority Residents of Liberia file this with Ministry of Finance and Development Planning."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the LRA taxpayer account form must match the identity document Liberia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge LRA taxpayer account at Ministry of Finance and Development Planning and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Landmark",
+      "description": "Internal Affairs supervises county administrations and local customary governance.",
+      "services": [
+        {
+          "name": "County residence confirmation",
+          "description": "A resident asks the county administration to confirm residence Residents of Liberia file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Traditional council record",
+          "description": "A family asks how a customary decision is recorded Residents of Liberia file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Local development complaint",
+          "description": "A clan reports a local administration complaint Residents of Liberia file this with Ministry of Internal Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Liberia, which counter accepts County residence confirmation when the applicant lives outside the main city",
+        "A Traditional council record file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Local development complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the County residence confirmation packet, matching the civil identity record.",
+        "Scan Traditional council record supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "County residence confirmation",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident asks the county administration to confirm residence Residents of Liberia file this with Ministry of Internal Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the County residence confirmation form must match the identity document Liberia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge County residence confirmation at Ministry of Internal Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gender-children-social",
+      "name": "Ministry of Gender, Children and Social Protection",
+      "icon": "HandHeart",
+      "description": "This ministry runs social protection and child-welfare cases Residents of Liberia use Ministry of Gender, Children and Social Protection for this work.",
+      "services": [
+        {
+          "name": "Social cash transfer query",
+          "description": "A household asks whether they are on a social cash-transfer list Residents of Liberia file this with Ministry of Gender, Children and Social Protection."
+        },
+        {
+          "name": "Child protection report",
+          "description": "A community reports a child-protection case Residents of Liberia file this with Ministry of Gender, Children and Social Protection."
+        },
+        {
+          "name": "Gender desk intake",
+          "description": "A person asks which county gender desk takes a complaint Residents of Liberia file this with Ministry of Gender, Children and Social Protection."
+        }
+      ],
+      "commonIssues": [
+        "In Liberia, which counter accepts Social cash transfer query when the applicant lives outside the main city",
+        "A Child protection report file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Gender desk intake after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social cash transfer query packet, matching the civil identity record.",
+        "Scan Child protection report supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social cash transfer query",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household asks whether they are on a social cash-transfer list Residents of Liberia file this with Ministry of Gender, Children and Social Protection."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social cash transfer query form must match the identity document Liberia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social cash transfer query at Ministry of Gender, Children and Social Protection and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "The Ministry of Agriculture registers farmers and runs extension in the counties.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "A farmer registers with the county agriculture office Residents of Liberia file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Input distribution list",
+          "description": "A farmer checks the seasonal input list Residents of Liberia file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Livestock movement paper",
+          "description": "A keeper asks which movement paper is required Residents of Liberia file this with Ministry of Agriculture."
+        }
+      ],
+      "commonIssues": [
+        "In Liberia, which counter accepts Farmer registration when the applicant lives outside the main city",
+        "A Input distribution list file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Livestock movement paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer registration packet, matching the civil identity record.",
+        "Scan Input distribution list supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer registers with the county agriculture office Residents of Liberia file this with Ministry of Agriculture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer registration form must match the identity document Liberia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer registration at Ministry of Agriculture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "commerce",
+      "name": "Ministry of Commerce and Industry",
+      "icon": "Briefcase",
+      "description": "Commerce and Industry registers businesses and trade licences Residents of Liberia use Ministry of Commerce and Industry for this work.",
+      "services": [
+        {
+          "name": "Liberia Business Registry filing",
+          "description": "A trader files a new business at the Liberia Business Registry Residents of Liberia file this with Ministry of Commerce and Industry."
+        },
+        {
+          "name": "Import permit query",
+          "description": "An importer asks which permit the commerce ministry requires Residents of Liberia file this with Ministry of Commerce and Industry."
+        },
+        {
+          "name": "Standards inspection",
+          "description": "A shop asks about a standards inspection Residents of Liberia file this with Ministry of Commerce and Industry."
+        }
+      ],
+      "commonIssues": [
+        "In Liberia, which counter accepts Liberia Business Registry filing when the applicant lives outside the main city",
+        "A Import permit query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Standards inspection after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Liberia Business Registry filing packet, matching the civil identity record.",
+        "Scan Import permit query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Liberia Business Registry filing",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A trader files a new business at the Liberia Business Registry Residents of Liberia file this with Ministry of Commerce and Industry."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Liberia Business Registry filing form must match the identity document Liberia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Liberia Business Registry filing at Ministry of Commerce and Industry and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mines-energy",
+      "name": "Ministry of Mines and Energy",
+      "icon": "Zap",
+      "description": "Mines and Energy licenses mineral activity and sets power-sector policy Residents of Liberia use Ministry of Mines and Energy for this work.",
+      "services": [
+        {
+          "name": "Class C mining licence query",
+          "description": "A small operator asks about a Class C mining licence Residents of Liberia file this with Ministry of Mines and Energy."
+        },
+        {
+          "name": "Concession community question",
+          "description": "A community asks which desk records a concession complaint Residents of Liberia file this with Ministry of Mines and Energy."
+        },
+        {
+          "name": "Power connection pointer",
+          "description": "A household is pointed to the utility connection step Residents of Liberia file this with Ministry of Mines and Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Liberia, which counter accepts Class C mining licence query when the applicant lives outside the main city",
+        "A Concession community question file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Power connection pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Class C mining licence query packet, matching the civil identity record.",
+        "Scan Concession community question supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Class C mining licence query",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A small operator asks about a Class C mining licence Residents of Liberia file this with Ministry of Mines and Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Class C mining licence query form must match the identity document Liberia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Class C mining licence query at Ministry of Mines and Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
